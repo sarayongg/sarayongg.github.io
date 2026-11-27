@@ -132,15 +132,12 @@ p { margin: 0 0 1em; }
   gap: 16px var(--gutter);
   margin-top: 20px;
 }
-@media (min-width: 640px) {
+/* Two caption columns only when the work column itself is wide enough
+   (it gets narrow on smaller laptops, where the intro sits beside it) */
+.work-list { container-type: inline-size; }
+@container (min-width: 640px) {
   .work-caption { grid-template-columns: 1fr 2fr; }
 }
-/* One-column caption (side quests) */
-.work-caption.single { display: block; max-width: 34rem; }
-.work-caption.single h3 { font-size: 1.125rem; }
-.work-caption.single .work-sub { color: var(--muted); font-size: 0.875rem; margin: 4px 0 12px; }
-.work-caption.single p:not(.work-sub) { color: var(--muted); font-size: 0.9375rem; }
-
 .work-who h3 { font-size: 1.125rem; }
 .work-who p { color: var(--muted); margin: 2px 0 0; }
 .work-what h4 { font-size: 1.0625rem; font-weight: 500; margin-bottom: 8px; }
