@@ -37,7 +37,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 a:hover { color: var(--muted); }
 a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
-h1, h2, h3 { line-height: 1.15; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+h1, h2, h3, h4 { line-height: 1.15; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
 p { margin: 0 0 1em; }
 
 .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gutter); }
@@ -85,6 +85,35 @@ p { margin: 0 0 1em; }
 
 .work-list { display: grid; gap: clamp(56px, 8vw, 96px); }
 
+/* "Main quest" and "Side quests" groups on the home page */
+.quest { display: grid; gap: clamp(56px, 8vw, 96px); }
+.quest-title {
+  color: var(--muted); font-size: 0.8125rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  padding-bottom: 12px; border-bottom: 1px solid var(--line);
+  margin-bottom: calc(24px - clamp(56px, 8vw, 96px));  /* sits close to its first project */
+}
+
+/* Tabs to switch between the groups (the group headings hide once tabs show) */
+.quest-tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--line); }
+.quest-tabs[hidden], .quest[hidden] { display: none; }
+.quest-tabs button {
+  appearance: none; background: none; border: 0; cursor: pointer;
+  padding: 0 0 12px; margin-bottom: -1px;
+  border-bottom: 1.5px solid transparent;
+  font: inherit; color: var(--muted); font-size: 0.8125rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.quest-tabs button:hover { color: var(--ink); }
+.tab-emoji { letter-spacing: 0; margin-left: 2px; }
+.quest-tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.quest-tabs button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.work-list.has-tabs { gap: 24px; }
+.has-tabs .quest-title {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
 .work-image {
   display: block;
   aspect-ratio: 3 / 2;   /* same shape as the case study images, so they can be reused here */
@@ -106,9 +135,15 @@ p { margin: 0 0 1em; }
 @media (min-width: 640px) {
   .work-caption { grid-template-columns: 1fr 2fr; }
 }
-.work-who h2 { font-size: 1.125rem; }
+/* One-column caption (side quests) */
+.work-caption.single { display: block; max-width: 34rem; }
+.work-caption.single h3 { font-size: 1.125rem; }
+.work-caption.single .work-sub { color: var(--muted); font-size: 0.875rem; margin: 4px 0 12px; }
+.work-caption.single p:not(.work-sub) { color: var(--muted); font-size: 0.9375rem; }
+
+.work-who h3 { font-size: 1.125rem; }
 .work-who p { color: var(--muted); margin: 2px 0 0; }
-.work-what h3 { font-size: 1.0625rem; font-weight: 500; margin-bottom: 8px; }
+.work-what h4 { font-size: 1.0625rem; font-weight: 500; margin-bottom: 8px; }
 .work-what p { color: var(--muted); font-size: 0.9375rem; }
 
 

@@ -38,17 +38,28 @@
     <!-- Right column: one block per project -->
     <main id="main" class="work-list" aria-label="Projects">
 
+      <!-- Tabs to switch between the groups below. They only appear when both
+           groups have projects; otherwise the groups just show their headings. -->
+      <div class="quest-tabs" role="tablist" aria-label="Projects" hidden>
+        <button type="button" role="tab" id="tab-main" aria-controls="quest-main">Main quest</button>
+        <button type="button" role="tab" id="tab-side" aria-controls="quest-side">Side quests <span class="tab-emoji" aria-hidden="true">✨</span></button>
+      </div>
+
+      <!-- MAIN QUEST: product design work -->
+      <section class="quest" id="quest-main" aria-labelledby="main-quest-title">
+        <h2 class="quest-title" id="main-quest-title">Main quest</h2>
+
       <article class="work">
         <a class="work-image dark-green" href="work/mercator-ai/" tabindex="-1" aria-hidden="true">
           <img class="fill" src="img/mercator-ai/houston-lot.webp" width="2000" height="1336" alt="">
         </a>
         <div class="work-caption">
           <div class="work-who">
-            <h2>Mercator.ai</h2>
+            <h3>Mercator.ai</h3>
             <p>Head of Product &amp; Design</p>
           </div>
           <div class="work-what">
-            <h3>From MVP to $750K ARR</h3>
+            <h4>From MVP to $750K ARR</h4>
             <!-- Room for more writing about the project here -->
             <p>Taking a construction-tech startup from a Canadian MVP to a US product in 3 states: learn from a beta, focus on three user goals, then treat data as the product.</p>
             <a class="button" href="work/mercator-ai/">Read more<span class="visually-hidden"> about Mercator.ai</span></a>
@@ -63,11 +74,11 @@
         </a>
         <div class="work-caption">
           <div class="work-who">
-            <h2>Properly</h2>
+            <h3>Properly</h3>
             <p>Product Designer</p>
           </div>
           <div class="work-what">
-            <h3>Creating a brand that survived an acquisition</h3>
+            <h4>Creating a brand that survived an acquisition</h4>
             <!-- Room for more writing about the project here -->
             <p>A two-week rebrand that grew into billboards, a Property Brothers campaign, and a visual brand Pine still uses today.</p>
             <a class="button" href="work/properly-brand/">Read more<span class="visually-hidden"> about creating Properly’s brand</span></a>
@@ -81,11 +92,11 @@
         </a>
         <div class="work-caption">
           <div class="work-who">
-            <h2>Properly</h2>
+            <h3>Properly</h3>
             <p>Product Designer</p>
           </div>
           <div class="work-what">
-            <h3>Linoleum, the Properly design system</h3>
+            <h4>Linoleum, the Properly design system</h4>
             <!-- Room for more writing about the project here -->
             <p>A design system for consistency and speedy frontend development, named after ugly Calgary floors.</p>
             <a class="button" href="work/properly-design-system/">Read more<span class="visually-hidden"> about Linoleum, the Properly design system</span></a>
@@ -99,11 +110,11 @@
         </a>
         <div class="work-caption">
           <div class="work-who">
-            <h2>Properly</h2>
+            <h3>Properly</h3>
             <p>Product Designer</p>
           </div>
           <div class="work-what">
-            <h3>Turning spreadsheet-style data into a story buyers can read</h3>
+            <h4>Turning spreadsheet-style data into a story buyers can read</h4>
             <!-- Room for more writing about the project here -->
             <p>Data is powerful. But the difference between useful and complicated comes down to design.</p>
             <a class="button" href="work/property-history/">Read more<span class="visually-hidden"> about Property History at Properly</span></a>
@@ -111,10 +122,84 @@
         </div>
       </article>
 
+      </section>
 
+      <!-- SIDE QUESTS: businesses and projects outside the day job -->
+      <section class="quest" id="quest-side" aria-labelledby="side-quests-title">
+        <h2 class="quest-title" id="side-quests-title">Side quests</h2>
+
+      <article class="work">
+        <a class="work-image" href="https://sarayong.com/toronto-road-deaths/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img class="fill" src="img/toronto-road-deaths/cover.jpg" width="2000" height="1200" alt="" loading="lazy" decoding="async">
+        </a>
+        <!-- Side quest cards use one column: title, small line under it, description, button -->
+        <div class="work-caption single">
+          <h3>Days since the last pedestrian or cyclist death</h3>
+          <p class="work-sub">Built with Claude Code • Nov 2026</p>
+          <p>I built an AI agent that uses Claude to read Toronto news and police reports twice a day. Once a day, it cross-checks the city’s official collision data, and the tracker updates automatically.</p>
+          <a class="button" href="https://sarayong.com/toronto-road-deaths/" target="_blank" rel="noopener">Visit the tracker ↗<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </article>
+
+      <article class="work">
+        <a class="work-image" href="https://www.etsy.com/shop/SaraKnitsCo" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="img/sara-knits-co/cover.jpg" width="900" height="900" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="work-caption single">
+          <h3>Sara Knits Co.</h3>
+          <p class="work-sub">Solopreneur • Founded 2015</p>
+          <p>Selling knit and crochet patterns online, with over 13,300 sales and a 4.9-star rating. Things really took off in 2020 and 2021, when everyone was looking for a stay-at-home hobby and picked up knitting.</p>
+          <a class="button" href="https://www.etsy.com/shop/SaraKnitsCo" target="_blank" rel="noopener">Visit the Etsy shop ↗<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </article>
+
+      <article class="work">
+        <div class="work-image">
+          <img src="img/easy-tiger/cover.jpg" width="900" height="900" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="work-caption single">
+          <h3>Silly Sir Brewing Co.</h3>
+          <p class="work-sub">Co-founder • 2017–2020</p>
+          <p>Launched our first beer, Easy Tiger Lemongrass Ale, at the LCBO in January 2018, followed by Sun Bear, a seasonal blonde ale with tea and honey, in summer 2019. Along the way we collaborated with Folly Brew Pub, People’s Pint Brewery and GTA Brews, and poured at festivals like the Toronto Festival of Beer and Cask Days.</p>
+        </div>
+      </article>
+
+
+      </section>
 
     </main>
   </div>
+
+  <script>
+    // Main quest / Side quests tabs. Opening sarayong.com/#side-quests starts on Side quests.
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.quest-tabs [role="tab"]'));
+      var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+      if (panels.some(function (p) { return !p; })) return;  // only one group published: no tabs
+
+      function show(i, focus) {
+        tabs.forEach(function (t, j) {
+          t.setAttribute('aria-selected', i === j);
+          t.tabIndex = i === j ? 0 : -1;
+          panels[j].hidden = i !== j;
+        });
+        if (focus) tabs[i].focus();
+      }
+      tabs.forEach(function (t, i) {
+        panels[i].setAttribute('role', 'tabpanel');
+        t.addEventListener('click', function () {
+          show(i);
+          history.replaceState(null, '', i ? '#side-quests' : location.pathname);
+        });
+        t.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') show((i + 1) % tabs.length, true);
+        });
+      });
+      document.querySelector('.quest-tabs').hidden = false;
+      document.querySelector('.work-list').classList.add('has-tabs');
+      show(location.hash === '#side-quests' ? 1 : 0);
+    })();
+  </script>
 
   <footer id="contact" class="site-footer">
     <div class="wrap">
